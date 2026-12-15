@@ -14,7 +14,7 @@ class KeyBot(discord.Client):
     async def setup_hook(self):
         await self.tree.sync()
 
-bot = KeyBot()
+bot = NeneBot()
 
 @bot.event
 async def on_ready():
